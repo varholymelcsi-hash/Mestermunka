@@ -1,1 +1,0 @@
-A vizsgaremek a hálózati infrastruktúra tervezéséről és szimulájiójáról szól, ezért nem tartalmaz külön adatbázist.
