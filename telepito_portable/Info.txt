@@ -1,1 +1,0 @@
-A szimulációs állomány (vizsgaremek)megnyitásához és futtatásához Cisco Packet Tracer program szükséges
